@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: st-joseph-anglican-mowe
+    runtime: static
+    buildCommand: echo "Static site, nothing to build"
+    staticPublishPath: .
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=86400
