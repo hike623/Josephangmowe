@@ -1,7 +1,7 @@
 # St. Joseph Anglican Church, Mowe
 
 Website for St. Joseph Anglican Church, Mowe, Ogun State (Egba-West Diocese).
-A fast, fully responsive static site (plain HTML, CSS and JavaScript) that adapts to phones, tablets, laptops and large screens. No build step, no database.
+A fast static site (plain HTML, CSS and JavaScript). No build step, no database.
 
 ## Project structure
 
